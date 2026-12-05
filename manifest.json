@@ -1,0 +1,9 @@
+{
+	"id": "command-set",
+	"name": "指令集",
+	"version": "0.1.0",
+	"minAppVersion": "1.7.2",
+	"description": "AI 驱动的代码指令查询器：输入指令解释含义，输入中文需求生成对应指令。",
+	"author": "Junyi",
+	"isDesktopOnly": false
+}
