@@ -3,7 +3,7 @@
 	"name": "指令集",
 	"version": "0.1.0",
 	"minAppVersion": "1.7.2",
-	"description": "AI 驱动的代码指令查询器：输入指令解释含义，输入中文需求生成对应指令。",
+	"description": "使用 AI 解释命令行指令，或根据中文需求生成指令.",
 	"author": "Junyi",
 	"isDesktopOnly": false
 }
