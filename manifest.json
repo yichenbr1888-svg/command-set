@@ -1,9 +1,9 @@
 {
 	"id": "command-set",
-	"name": "指令集",
-	"version": "0.1.0",
+	"name": "Command Set",
+	"version": "0.1.1",
 	"minAppVersion": "1.7.2",
-	"description": "使用 AI 解释命令行指令，或根据中文需求生成指令.",
+	"description": "Explain command-line instructions and generate commands from natural language using AI.",
 	"author": "Junyi",
 	"isDesktopOnly": false
 }

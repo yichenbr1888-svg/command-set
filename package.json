@@ -1,6 +1,6 @@
 {
 	"name": "command-set",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "AI-powered command lookup and generation for Obsidian.",
 	"main": "main.js",
 	"type": "module",
